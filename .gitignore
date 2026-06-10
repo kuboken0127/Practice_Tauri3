@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Rust / Cargo (src-tauri/.gitignore にも同内容あり、ルートからも除外)
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Tauri ビルド成果物
+src-tauri/target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/settings.json
+.idea/
+*.suo
+*.user
