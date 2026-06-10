@@ -1,21 +1,24 @@
-# Node
-node_modules/
-dist/
-.vite/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Rust / Cargo (src-tauri/.gitignore にも同内容あり、ルートからも除外)
-src-tauri/target/
-src-tauri/gen/schemas/
+node_modules
+dist
+dist-ssr
+*.local
 
-# Tauri ビルド成果物
-src-tauri/target/
-
-# OS
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
 .DS_Store
-Thumbs.db
-
-# エディタ
-.vscode/settings.json
-.idea/
 *.suo
-*.user
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
